@@ -1,0 +1,3 @@
+## Ervaring delen binnen de squad (21/09)
+
+Tolga kwam naar me toe met een probleem dat hij zijn Javascript niet werkend kreeg. Ik had dit probleem zelf ook voor onze squadpage leertaak. We probeerde onze Javascript code in eerste instantie allebei in het `<script> </script>` element te zetten dat al op de `index.svelte` stond. Dit werkt niet. Ik kwam erachter, na wat trial en error, dat je de Javascript code in de `app.html` in een `<script> </script>` element moest zetten. Toen Tolga zijn probleem aankaartte wist ik dus hoe je dit moest oplossen en kon ik mijn eigen ervaring met hem delen.
